@@ -20,7 +20,7 @@
 <tr>
 <td align="center">
   
-<img src="wip1#.png" width="60%">
+<img src="wip#.png" width="60%">
 
 </td>
 
@@ -32,7 +32,7 @@
 
 <td align="center">
   
-<img src="wip3#.png" width="60%">
+<img src="wip#.png" width="60%">
 
 </td>
 
