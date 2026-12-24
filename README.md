@@ -26,7 +26,7 @@
 
 <td align="center">
   
-<img src="wip4.png" width="80%">
+<img src="wip4.png" width="100%">
 
 </td>
 
